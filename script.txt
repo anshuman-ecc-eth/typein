@@ -1,0 +1,118 @@
+Hello and welcome back.
+Let's distinguish a few things.
+Productivity tools. Legal databases.
+Research automations. Legal AI and so on.
+It's a huge and... erm... messy bucket.
+But keep all that on one side for a moment
+... and legal semantics on the other.
+What does that even mean?
+Good question.
+Simply put,
+... it is the task of legal-meaning-making.
+Think of legal semantics as one object.
+Don't separate the 'legal' from the 'semantics'.
+Y?
+Because the way something becomes 'meaningful' in the law
+... is very different from how it becomes 'meaningful' generally.
+Consider a series of random objects..
+Atoms. Sandpaper. Mitochondria. Glass.
+Quarter notes. Bookshelves. The force of gravity.
+Shrubs. Tanks, Banks, Ranks...
+I could go on...
+These are all "meaningful" things.
+But they will have no meaning in law unless
+... they're mentioned, explicitly or implicitly,
+... by an authoritative legal source.
+Figuring out what this source is,
+... how it relates to other sources...
+... whether the object concerned is covered by it...
+... and how its coverage fits with the rest of the law
+... is not an exercise in logic.
+That's the important point.
+An interpretation doesn't become "legal" because it is algorithmically generated.
+It becomes legal by being accepted
+... by a specific group of people.
+What specific group, you wonder?
+Well, I don't want to hurt your feelings..but
+... there's a loose group of people in society who
+.... control the criteria of legal validity,
+... let's call them the 'official class'.
+You know...
+Legislators. Judges. Bureaucrats. Lawyers. Politicians. Legal Academics.
+You get the picture.
+What the Supreme Court says is "legal"
+... sure, that's easy.
+But what if you take seven judges of the Supreme Court
+... and record what they say over a Friday dinner?
+Is *that* legally meaningful or not?
+Clearly, this is not something that can be answered
+... through logic alone.
+Y?
+Because everything depends on context.
+And context is sociological.
+To answer the question of legal validity
+... we always need social context.
+Let's return to the judges' dinner example.
+Where was it held?
+Was it an official or unofficial event?
+What was the tone in which the judges made the remark?
+Did one of them say it and the others simply nod?
+Did they release a statement the next day?
+Was it under the Court's stamp and seal?
+You see the problem, I'm sure..
+There's no checklist here that we can automate.
+Social context keeps shifting.
+And legal meanings are built on this shifting foundation.
+Which doesn't mean that they are unknowable or indeterminate.
+Simply that there's no magical formula
+... for differentiating natural language from legal language.
+Don't get me wrong.
+Many small tasks in legal workflows can be automated.
+But legal semantics is just not one of them.
+It doesn't matter how much data AI companies collect
+... from books, databases, the internet, social media
+... they won't be able to find the secret sauce of legal validity.
+Because it doesn't exist.
+Everything depends on the official class
+... on what they say and write.
+To a certain extent, this also happens in math.
+Think of the recent Riemann hypothesis news.
+If AI has indeed proved it, then why has it not been renamed
+... the "Riemann Theorem" already?
+For a proof to be valid, there has to be a rough consensus
+... within the community of (human) mathematicians.
+This consensus takes time to form.
+Many are saying that Claude's "proof" is not a proof at all
+... because it is unreadable for human mathematicians.
+What's true for mathematical validity is even truer for legal validity.
+Legal truths emerge through consensus
+... within a community of interpreters.
+When we imagine the law, we see black words on white
+But in reality, it is a never-ending series of interpretations
+superimposed on another never-ending series
+... of official interpretations.
+Every time a significant lawyer makes a public post
+... legal meaning shifts a little.
+Think about it.
+If Legal AI was indeed superintelligent
+... would it really be 'asking' for regulation?
+Wouldn't it have created the regulation
+and given it the force of law, all by itself?
+In the first article on the hyvmind blog
+... called "The Paradox of Legal AI"
+... there's an idea called the "the sociological filter."
+In case you're interested in going a bit deeper on this topic.
+The blog password is "garth-greenhand".
+[Don't ask.]
+Hmmmm... this video is getting long
+... let me not test your patience.
+I'm sure you get the main point
+Legal semantics cannot be automated.
+Because automation assumes a logical, repeatable formula.
+And such a thing doesn't exist for legal meanings.
+If you're a legal researcher, therefore
+... the message is simple
+... keep calm
+... use AI to ease your workflows
+... guard your intelligence as well as possible
+... and carry on.

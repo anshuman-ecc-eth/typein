@@ -1,0 +1,18 @@
+# Chapters for the YouTube description.
+# Format: <line number in script.txt> <title>
+# The line number is the screen that STARTS the chapter. Line 1 is always 0:00.
+# Every chapter must run at least 10s or YouTube will not show the chapter list.
+1 The messy bucket
+6 Legal semantics, on the other side
+17 Meaningful vs legally meaningful
+26 Not logic, but interpretation
+32 The official class
+43 The judges' dinner
+51 Context is sociological
+56 No checklist to automate
+69 What automation cannot do
+78 The same problem in mathematics
+87 Consensus, and a never-ending series
+96 Would a superintelligent legal AI ask for regulation?
+101 The sociological filter
+108 Keep calm and carry on

@@ -1,0 +1,134 @@
+{{insert intro_noise}}
+Hullo and welcome back.
+In the last video I argued that
+... legal semantics cannot be automated.
+That was the nut.
+In a shell,
+... if you like.
+Why did I make that argument though?
+Let me clarify.
+Do sit down.
+Here's a coffee.
+{{insert coffee ascii animation}}
+Now then,
+... I wanted to show that most 'legal AI' products
+... are just productivity tools.
+Remember the OpenAI Astra launch video?
+No?
+That's fine,
+... I've linked it below.
+There's a scene in which the lawyer
+... is talking to a wall / screen / projector / agent / thing,
+... he's reading a legal document on it
+... walking around,
+... full swagger, mick jagger
+... and then he asks the wall-agent-screen-thing
+[...erm... wast? shall we call it that]
+... to draft a clause
+... and then he edits that clause
+... by talking to the wast
+... and boom, it makes the changes.
+Cool, right?
+Not really.
+Quite meh, if you ask me.
+The ad itself is not very interesting.
+Except for the fact that
+... it reveals the core imagination
+... behind the 'legal AI' market.
+{{insert salesman}}
+This is the knucklehead
+... I'm arguing against.
+Y even bother right?
+Because, you see,
+... the value of Hyvmind
+... it won't become apparent
+... until we clear up this 'legal AI' fog.
+The best way to do that IMO
+... is to distinguish "legal productivity tools"
+... from legal semantics.
+Legal AI is at best a productivity tool
+... not a replacement for semantic labour.
+At any rate, we all know
+... that "AI" is a marketing term.
+It hides more than it reveals.
+AI's hype men keep making
+... unsophisticated counterarguments.
+{{insert salesman_rag}}
+Now, on an ordinary day
+... I wouldn't bother correcting them
+... but their overbearing frothiness
+... is causing young researchers to doubt themselves
+So it's important to push back.
+First of all,
+... it's not just about the Sources.
+It's about the interplay between the Sources and the Officials.
+Second of all,
+... there is no canonical method by which we can
+... separate relevant from irrelevant sources.
+That distinction is, in itself,
+... a question of interpretation.
+Which means that Officials will disagree about it.
+And disagreements are the heart of legal semantics.
+I don't expect clanker salesmen to understand that.
+Because, you know
+... if you've ever had conversations with a language model
+... on matters of cosmic resonance
+... then you know that they can't handle contradictions
+... they either agree or disagree with you
+... usually the former.
+Because they're just trying to predict the next coherent word
+... which to them [god bless their tiny chips]
+... aren't even words
+... just numbers banging about in the dark
+If your local politician was explaining the latest law
+... by hurling a random stream of numbers at you
+... then you would be right
+... to re-examine your political choices.
+Legal reasoning must happen
+... (1), in public
+... (2), by humans
+... and (3),
+... in words that other humans understand.
+The process doesn't just matter.
+It is central.
+It is part of the outcome we call 'legal validity'.
+If you go up the legitimacy chain
+... and ask
+... "how does this law have power over me?"
+You'll find the assumption
+... that you consented to it in some way.
+Now we can challenge this assumption
+... and get into the weeds of political obligation theory.
+But it's clear that public reasoning
+... is absolutely essential to the law.
+Language models, on the other hand,
+... are word-blind.
+All they see are numbers.
+Even if we call what they're doing 'reasoning'
+... it is not the sort of reasoning law requires.
+But of course,
+... that doesn't stop the hype machine.
+And don't get me wrong.
+I like numbers.
+I wish I was better at them TBH.
+But even in math, proofs require explanations
+... and these explanations must be
+... wait for it,
+... in WOOORDS
+... that HUUUUUUMANS can grasp.
+That's how explanations travel and gain legitimacy
+... by being accepted by humans who understand what they're about.
+I'm sure you're following the whole Riemann debate.
+{{insert images}}
+It's so ridiculously obvious.
+But superintelligence peddlers still need to hear it.
+Science, reason, rationality
+... all of them require human explanation
+... because they are fundamentally human endeavours.
+If you can't explain automated outputs
+... then you're selling faith in a box.
+Faith.
+In.
+A.
+Box.
+{{insert faith fire text}}

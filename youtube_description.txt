@@ -1,0 +1,31 @@
+Legal AI can read every case ever written. It still doesn't know what the law means.
+
+0:00 The messy bucket
+0:12 Legal semantics, on the other side
+0:39 Meaningful vs legally meaningful
+1:03 Not logic, but interpretation
+1:19 The official class
+1:49 The judges' dinner
+2:08 Context is sociological
+2:21 No checklist to automate
+2:57 What automation cannot do
+3:21 The same problem in mathematics
+3:48 Consensus, and a never-ending series
+4:14 Would a superintelligent legal AI ask for regulation?
+4:27 The sociological filter
+4:45 Keep calm and carry on
+
+A short essay on why "legal semantics" is not another productivity tool for lawyers.
+
+Legal AI keeps being sold as a bucket of automation: research, drafting, retrieval, review. This video draws the line between the tasks that can be automated and the one thing that cannot, because legal meaning is not derived — it is conferred.
+
+The argument in brief: something only has meaning in law once an authoritative source says so, and deciding who counts as authoritative is not a logical operation. It is sociological. It depends on the official class — legislators, judges, bureaucrats, lawyers, politicians, legal academics — and on context that keeps shifting underneath the law.
+
+The same is true in mathematics, which is why "Claude proved the Riemann hypothesis" has not been renamed the Riemann Theorem. Validity needs a community to accept it, and consensus takes time.
+
+Full article on the hyvmind blog: "The Paradox of Legal AI".
+
+—
+
+Music: "Investigations" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 — http://creativecommons.org/licenses/by/4.0/

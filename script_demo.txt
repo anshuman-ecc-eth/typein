@@ -1,0 +1,66 @@
+- Hullo and welcome back.
+- This deep dive is about legal semantics.
+- An important concept that gets lost in the noise.
+- Let's start with its opposite.
+- A simple category called "legal productivity tools".
+- You know,
+- ... things like databases, plugins, dashboards, casemaps etc.
+- {{Create a central 2d box with the title Legal Productivity Tools. Inside it, centralised animated text, generate "Databases, Plugins, Dashboards, Casemaps etc."}}
+- "Legal AI" also belongs in this category.
+- At least, in its current avatar.
+- {{Add "Legal AI" below Dashboards, Casemaps}}
+- Legal semantics, on the other hand, is very different.
+- It is not something we use to enhance productivity.
+- It is the process of legal-meaning-making.
+- {{Shrink the existing Legal Productivity Tools box to the left. It's contents can be erased to make space. Just keep the title. Add a new box to the right titled Legal Semantics. Inside this second box write "Legal-Meaning-Making".}}
+- It is important to think of legal semantics as one object.
+- Erm, I mean... to not separate the 'legal' from the 'semantics'.
+- Y?
+- Because the way something becomes 'meaningful' in the law
+- ... is very different from how it becomes 'meaningful' generally.
+- Consider a series of random objects.
+- Atoms. Sandpaper. Mitochondria. Glass. Paperclips.
+- Quarter notes. Bookshelves. The force of gravity.
+- Shrubs. Tanks, Banks, Ranks.
+- I could go on.
+- {{Shrink the existing two boxes and stack them vertically. By now they should only have their titles, and no content, i.e. Legal Productivity Tools and Legal Semantics. Add a third box titled "Random Meaningful Objects" with the content "Atoms, Sandpaper, Mitochondria, Glass, Paperclips etc."}}
+- These are all "meaningful" things.
+- But they are meaningless in law unless they're mentioned
+- ... explicitly or implicitly,
+- ... by an authoritative legal source.
+- You know,
+- ... some case, statute, notification etc.
+- ... that sort of thing.
+- These sources act as the first filters of legal meaning.
+- They prevent random particles from the general universe of meaning
+- ... from entering the world of legal meaning.
+- {{Animate five little pulsing cyan dots inside the box Random Meaningful Objects. Animate 3 pink pulsing dots inside the box Legal Semantics. Draw a straight vertical dashed line between Random Meaningful Objects and Legal Semantics. Label this line "Legal Sources". Animate five lines that start from each of the cyan dots and move towards Legal Semantics. But two of them stop at the vertical dashed line. Three of them get through and meet each one of the pink pulsing dots. When the line from the cyan dots reaches the pink dots, the latter become glowing yellow dots.}}
+- Don't be misled by the visual simplicity of this filter.
+- Each dash is a complex world of rules and conventions.
+- {{Draw green springlike spirals around each dash in the vertical dashed line, i.e. Legal Sources. Start from the top and go down the line. When this spiral animation finishes, start from the bottom dashes and draw purple spirals going upward. When both animations are over the dashed line should be covered by two non-overlapping, visually distinct glowing spirals, one green and the other purple.}}
+- But I'll leave all that for a future video.
+- Suffice to say that
+- ... figuring out what each source contains,
+- ... how it relates to other sources
+- ... how far it extends
+- ... and how it expands and contracts
+- ... these are not mathematical exercises.
+- The filter is a complex web of social rules, habits, conventions and agreements.
+- To be honest, it's a universe in itself.
+- {{Make all other objects apart from the Legal Sources line 70% transparent. Transform the dashed line into a dashed box with the same title. Simultaneously transform the purple and green spirals into a complex web that extends throughout the screen to the edges. Like a dual coloured neural net. Make sure signals are randomly passing between different nodes of this net once the transformation is complete.}}
+- Something for a future video.
+- The important point is this
+- ... an ordinary meaning cannot become "legal" unless it passes through this filter.
+- It doesn't have the password.
+- It can't get the password by playing some logical or mathematical game.
+- It can only get the password by being accepted by a specific group of people.
+- What people, you ask?
+- Well, I don't want to hurt your feelings... but
+- ... there's a loose group of people in society who
+- .... control the criteria of legal validity,
+- ... let's call them 'The Officials'.
+- You know
+- Legislators. Judges. Bureaucrats. Lawyers. Politicians. Advisors.
+- Yes, them.
+- They are the living nodes of this web.
+- {{Reverse the last transformation. From the complex purple and green web return to the three boxes with full opacity and the dashed line without spirals. On top of the dashed line, add the label: The Officials.}}

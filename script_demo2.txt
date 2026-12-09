@@ -1,0 +1,183 @@
+- Hullo and welcome back.
+- This deep dive is about legal semantics.
+- An important concept that gets lost in the noise.
+- Let's start with a simple category
+- ... "legal productivity tools".
+- You know,
+- ... things like databases, plugins, dashboards, casemaps etc.
+- {{Create a central 2d box with the title Legal Productivity Tools. Inside it, centralised animated text, generate "Databases, Plugins, Dashboards, Casemaps etc."}}
+- "Legal AI" also belongs in this category.
+- At least, in its current avatar.
+- {{Add "Legal AI" below Dashboards, Casemaps}}
+- Legal semantics, on the other hand, is very different.
+- It is not something we use to enhance productivity.
+- It is the process of legal-meaning-making.
+- {{Shrink the existing Legal Productivity Tools box to the left. It's contents can be erased to make space. Just keep the title. Add a new box to the right titled Legal Semantics. Inside this second box write "Legal-Meaning-Making".}}
+- Consider a series of random objects.
+- Atoms. Sandpaper. Mitochondria. Glass. Paperclips.
+- Quarter notes. Bookshelves. The force of gravity.
+- Shrubs. Tanks, Banks, Ranks.
+- I could go on.
+- {{Shrink the existing two boxes and stack them vertically. By now they should only have their titles, and no content, i.e. Legal Productivity Tools and Legal Semantics. Add a third box titled "Random Meaningful Objects" with the content "Atoms, Sandpaper, Mitochondria, Glass, Paperclips etc."}}
+- These are all "meaningful" things.
+- But they are meaningless in law unless they're covered
+- ... explicitly or implicitly,
+- ... by an authoritative legal source.
+- Some caselaw, statute, notification etc.
+- ... that sort of thing.
+- These sources act as filters.
+- They prevent random particles in the general universe of meaning
+- ... from entering the world of legal meaning.
+- {{Animate five little pulsing cyan dots inside the box Random Meaningful Objects. Animate 3 pink pulsing dots inside the box Legal Semantics. Draw a straight vertical dashed line between Random Meaningful Objects and Legal Semantics. Label this line "The Sources". The label should be horizontal and it should sit above the vertical line. Animate five lines that start from each of the cyan dots and move towards Legal Semantics. But two of them stop at the vertical dashed line. Three of them get through and meet each one of the pink pulsing dots. When the line from the cyan dots reaches the pink dots, the latter become glowing yellow dots.}}
+- Don't be misled by the visual simplicity of this filter.
+- It has another layer.
+- {{Change the colour of the the Sources dashed line to green. Also change the colour of the label. Add another dashed line parallel to it, next to it. It's colour should be purple. Leave it unlabelled for now.}}
+- Figuring out what each source contains,
+- ... how it relates to other sources
+- ... how far it extends
+- ... and how it expands and contracts
+- ... these are not mathematical exercises.
+- The filters are a complex web of social rules, habits, conventions and agreements.
+- To be honest, they're an entire universe in themselves.
+- {{Make all other objects apart from the Sources line and the purple line next to it, 70% transparent. Expand and transform the two dashed lines into a dual coloured neural net that spreads across the screen. Make sure green and purple signals are randomly passing between different nodes of this net.}}
+- Ordinary meanings cannot become "legal" unless they pass through these filters.
+- They don't have the password, you might say.
+- And they can't get the password by playing some logical or mathematical game.
+- In order to get through they must be accepted.
+- By whom?
+- Good question.
+- I don't want to hurt your feelings... but
+- ... there's a loose group of people in society who
+- .... well
+- ... control the criteria of legal validity,
+- ... let's call them 'The Officials'.
+- Legislators. Judges. Bureaucrats. Lawyers. Politicians. Advisors. Academics.
+- They are the living nodes of this web.
+- {{Reverse the last transformation. From the complex purple and green web return to the three boxes with full opacity and the dashed line without spirals. Below the purple dashed line, add the label: The Officials.}}
+- Most people have a very simplistic understanding
+- ... of the relation between The Sources and The Officials.
+- They think: "whatever the Parliament and the Courts say becomes 'legal', that's all."
+- But reality is more complex.
+- It includes historical, institutional, linguistic and normative constraints.
+- Fancy words we don't need to worry about right now.
+- Take a simple example.
+- Let's say you're at a Friday dinner
+- ... with seven judges of the Supreme Court
+- ... and you secretly record what they say.
+- This is just a thought experiment.
+- Don't get ideas.
+- Now, the question is
+- ... is everything in that recording legally meaningful?
+- Clearly, such a question cannot be answered
+- ... through logic alone.
+- Everything depends on context.
+- And context is sociological.
+- We need more goss on the dinner, basically.
+- Where was it held?
+- Was it an official or unofficial event?
+- What was the tone in which the judges made the remark?
+- Did one of them say it and the others simply nod?
+- Did they release a statement the next day?
+- Was it under the Court's stamp and seal?
+- You see the problem?
+- There's no exhaustive checklist here.
+- There's no clear rule by which we can say "this is relevant, that is not."
+- That's how social context works.
+- It keeps shifting because
+- ... societies are never static.
+- That's the point I'm making.
+- Legal meanings are built on this always-shifting foundation.
+- To return to the productivity point,
+- ... many small tasks in legal workflows can be automated, sure.
+- Like search, summarisation, formatting, drafting etc.
+- {{Add the word "Automation" to the diagram, in some empty space near the box legal productivity tools. Add it as a separate box title. Then draw a straight line from the edge of legal productivity tools to automation. Include the items, "Search, Summarisation, Formatting, Drafting, etc. in this box.}}
+- But legal semantics is not one of them.
+- {{Bring the Legal Productivity Box on the right side, below the Random Meanings box. Shrink all the boxes to just their titles to make space. Keep the dashed label line in the middle. Shift the legal Semantics box to the top left.}}
+- In order to become legally meaningful
+- ... the outputs of automation must pass through the same dual filter.
+- {{Animate five little pulsing cyan dots inside the box Automation box. Animate 3 pink pulsing dots inside the box Legal Semantics. Draw a straight vertical dashed line between Automation and Legal Semantics. Label this line "Legal Sources". Animate five lines that start from each of the cyan dots and move towards Legal Semantics. But two of them stop at the vertical dashed line. Three of them get through and meet each one of the pink pulsing dots. When the line from the cyan dots reaches the pink dots, the latter become glowing yellow dots.}}
+- Legal tech upstarts collect your data
+- ... because they don't have the secret sauce of legal validity.
+- They try to create representations of the dual filter using that data
+- ... because that's the closest approximation they have
+- ... the residues and traces of past decisions.
+- They treat it like gold dust
+- ... and use it to build 'proprietary algorithms' that [they claim]
+- ... can generate 'automated outputs' that are legally meaningful out of the box.
+- It's all marketing hype.
+- As we have seen, the nodes of the real filters cannot be automated
+- ... because they are live interpretations of The Sources by The Officials.
+- Each attempt at semantic automation is made obsolete within seconds
+- ... because official interpretations
+- ... and the interpretations of these interpretations [which are also important]
+- ... will keep shifting.
+- This may sound complex.
+- But it's actually a very simple idea.
+- The 'human' layer exists in every field of knowledge.
+- Take math.
+- I'm sure you've heard the recent Riemann hypothesis news.
+- If AI has indeed 'proved' it, then why has it not been renamed
+- ... the "Riemann Theorem" yet?
+- You see,
+- For a mathematical proof to be valid,
+- ... it has to be accepted by human mathematicians.
+- There has to be a rough consensus between them.
+- An internal understanding has to develop within that knowledge group.
+- It takes time because complex details have to be worked out.
+- Importantly, they have to be worked out by humans
+- ... for humans.
+- Many mathematicians are saying that Claude's "proof" is not a proof at all
+- ... because it is unreadable by humans.
+- A proof is, after all, relational.
+- Who is Claude trying 'proving' something to, if not us?
+- [Don't even get me started on that 'recursive self-improvement' crap]
+- [Improvement for what?! to what end?! for improvement's sake?!]
+- [or for humanity's sake?! goddamn these people are crazy..]
+- [anyway...]
+- [breathe in...]
+- [phew...]
+- [I'm ok]
+- [I'm alright]
+- [what was I saying?]
+- [ah yes..]
+- What's true for mathematical validity is even truer for legal validity.
+- Legal truths emerge through consensus.
+- ... within a community of interpreters.
+- When we look at the law, we see black words on white.
+- What we don't see is the never-ending series of interpretations
+- ... superimposed on another never-ending series of official interpretations.
+- Every phone call, every chai-time chat, every nod in the corridor, every social media post
+- ... shifts the universe of legal semantics.
+- It makes some strands stronger, others weaker
+- ... and introduces new ones.
+- Think about this from another angle.
+- If Legal AI was indeed superintelligent
+- ... would it really be 'asking' for regulation?
+- Wouldn't it have created the regulation itself
+- and given it the force of law?
+- Just like Claude cannot guarantee
+- ... that it's "proof" of the Riemann hypothesis will be accepted by the mathematical community,
+- ... legal AI products cannot guarantee that their interpretations will be valid.
+- There's a deeper problem with them
+- ... they can't distinguish legal language from natural language.
+- But I won't discuss that here.
+- Check the video titled "you can't create synthetic data for the law"
+- ... if you're interested in that idea.
+- Also, if you want a detailed write-up of the ideas discussed here
+- ... check the hyvmind.app blog
+- ... specifically, the article titled "The Paradox of Legal AI"
+- The blog password is "garth-greenhand".
+- [Don't ask.]
+- Okay... this video has become way too long.
+- Let me not test your patience.
+- I'm sure you get the main point
+- Legal semantics cannot be automated.
+- Because automation assumes a logical, repeatable formula.
+- And such a thing doesn't exist for legal meanings.
+- Ordinary meanings, including the outputs of automation,
+- ... will be stopped by the dual filter,
+- ... which is nothing but the human layer
+- ... through which official interpretations are
+- ... checked, cleaned, refined, accepted, modified
+- ... you get the drift.
+- {{Finally, transform all existing objects into two boxes separated by a vertical dashed line. The left box is called Legal Semantics. The Right box is called Automated Outputs. Many cyan pulsing dots throughout the box (around 17-21), scattered about, not in neat lines. Fewer pulsing pink dots in the semantics box (around 7-9). Lines start from the cyan dots, some are interrupted, some pass through. Those that pass through meet the pink dots and become yellow. Same aesthetic as earlier.}}
