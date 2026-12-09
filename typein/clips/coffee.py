@@ -99,7 +99,7 @@ def compose(index: int, cols=COLS, rows=ROWS):
 
 
 def render_frame(index: int, raster=None):
-    from ascii_stage import Raster
+    from typein.ascii_stage import Raster
 
     if raster is None:
         raster = Raster(COLS, ROWS)
@@ -110,7 +110,7 @@ def render_frame(index: int, raster=None):
 if __name__ == "__main__":
     from PIL import Image
 
-    from ascii_stage import Raster
+    from typein.ascii_stage import Raster
 
     print("total", TOTAL_FRAMES, "frames", round(TOTAL_FRAMES / FPS, 3), "s")
     raster = Raster(COLS, ROWS)

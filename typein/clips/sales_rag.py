@@ -10,7 +10,9 @@ that bubble holds (typing runs at the shared 42 cps).
 
 from __future__ import annotations
 
-from sales_scene import BEAT, BPM, COLS, FPS, ROWS, SalesScene
+import os
+
+from typein.clips.sales import BEAT, BPM, COLS, FPS, ROWS, SalesScene
 
 BUBBLES = [
     ["If legal semantics is", "all about identifying", "relevant Sources..."],
@@ -40,8 +42,9 @@ if __name__ == "__main__":
 
     from PIL import Image
 
-    sys.path.insert(0, ".")
-    from ascii_stage import Raster
+    ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    sys.path.insert(0, ROOT)
+    from typein.ascii_stage import Raster
 
     print("total", TOTAL_FRAMES, "frames", round(TOTAL_FRAMES / FPS, 3), "s",
           "|", TOTAL_BEATS, "beats")

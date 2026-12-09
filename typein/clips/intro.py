@@ -21,12 +21,12 @@ from random import choice, random as rand
 
 from PIL import Image, ImageDraw, ImageFont
 
-HERE = os.path.dirname(os.path.abspath(__file__))
-VENDOR = os.path.join(HERE, "vendor")
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VENDOR = os.path.join(ROOT, "vendor")
 if VENDOR not in sys.path:
     sys.path.insert(0, VENDOR)
 
-PRESS_START = os.path.join(HERE, "fonts", "PressStart2P-Regular.ttf")
+PRESS_START = os.path.join(ROOT, "fonts", "PressStart2P-Regular.ttf")
 
 COLS, ROWS = 21, 11
 WIDTH, HEIGHT = 1920, 1080

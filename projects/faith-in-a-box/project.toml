@@ -1,0 +1,57 @@
+[project]
+title = "All aboard the anti-hype train"
+slug = "faith-in-a-box"
+script = "script_faith.txt"
+
+[text]
+font_size = 34
+max_w = 12.4
+max_h = 7.0
+row_buff = 0.32
+cps = 30.0
+fade_out = 0.14
+gap = 0.10
+highlight = "legal semantics"
+thought_colour = "#888888"
+
+[timing]
+bpm = 182.0
+min_hold = 1.071
+
+[audio]
+# RetroFuture-Clean, 91 BPM beat with a 182 BPM pulse. The cuts sit on the
+# pulse, so the loop is 616 pulses and the track is delayed by 69 ms to put its
+# measured grid on the cut grid.
+track = "media/audios/RetroFuture-Clean(chosic.com).mp3"
+beats = 616
+fade = 5.0
+padms = 69
+overlap = 0.65934
+
+[render]
+scenes = ["FaithA", "FaithB", "FaithC", "FaithD", "FaithE"]
+scene_dir = "media/videos/faith_scene/1080p30"
+partials = 4000
+
+[assembly]
+master = "media/videos/faith/FaithInABox.mp4"
+pieces = [
+  { file = "media/ascii/intro_noise.mp4", bpm = 182.0 },
+  { scene = "FaithA", bpm = 182.0 },
+  { file = "media/ascii/coffee.mp4", bpm = 182.0 },
+  { scene = "FaithB", bpm = 182.0 },
+  { file = "media/ascii/salesman.mp4", bpm = 182.0 },
+  { scene = "FaithC", bpm = 182.0 },
+  { file = "media/ascii/salesman_rag.mp4", bpm = 182.0 },
+  { scene = "FaithD", bpm = 182.0 },
+  { stills = true, bpm = 182.0 },
+  { scene = "FaithE", bpm = 182.0 },
+  { file = "media/ascii/faith_fire_text.mp4", bpm = 0.0 },
+]
+
+[assembly.stills]
+dir = "media/images"
+pattern = "{n}.png"
+count = 7
+pulses = 15
+out = "media/videos/faith_pieces"

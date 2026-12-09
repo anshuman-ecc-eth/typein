@@ -1,9 +1,11 @@
-"""Burn the held line with TerminalTextEffects, in colour, at the type-in layout.
+"""Burn a held line with TerminalTextEffects, in colour, at the type-in layout.
 
 The burn has to start from exactly where Manim left the line, so the glyph grid
-is derived from `faith_scene.build_screens` (same font size, same left edge, same
-row centres) and each character is drawn per cell in Press Start 2P -- flame
-characters (Unicode blocks) fall back to DejaVu Sans Mono.
+is derived from the same engine that renders the screens (same font size, same
+left edge, same row centres) and each character is drawn per cell in Press
+Start 2P -- flame characters (Unicode blocks) fall back to DejaVu Sans Mono.
+
+Currently unused by the shipped projects; kept as an option.
 
     python tools/burn_clip.py [out.mp4]
 """
@@ -21,7 +23,9 @@ sys.path.insert(0, os.path.join(HERE, "vendor"))
 
 from PIL import Image, ImageDraw, ImageFont
 
-import faith_scene as F
+from typein import style as S
+from typein.style import config
+from typein.text import build_screens
 
 W, H = 1920, 1080
 FPS = 30
@@ -34,17 +38,29 @@ PS2P = ImageFont.truetype(os.path.join(HERE, "fonts", "PressStart2P-Regular.ttf"
 MONO = ImageFont.truetype(os.path.join(HERE, "fonts", "DejaVuSansMono-Regular.ttf"), 64)
 
 
+def faith_last_line() -> tuple[str, str]:
+    """The last screen of the faith project's fourth block (the burn shot)."""
+    import importlib.util
+
+    path = os.path.join(HERE, "projects", "faith-in-a-box", "faith_scene.py")
+    spec = importlib.util.spec_from_file_location("faith_project", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.BLOCKS["FaithD"][-1], mod.FaithScene.PHRASE
+
+
 def w2p(x: float, y: float) -> tuple[float, float]:
-    fw, fh = F.config.frame_width, F.config.frame_height
+    fw, fh = config.frame_width, config.frame_height
     return (x + fw / 2) / fw * W, (fh / 2 - y) / fh * H
 
 
 def layout():
-    rows, held, _ = F.build_screens([F.TEXTS_D[-1]])[0]
+    line, phrase = faith_last_line()
+    rows, held, _ = build_screens([line], phrase=phrase)[0]
     x0, _ = w2p(held.get_left()[0], 0)
     ys = [w2p(0, r.get_center()[1])[1] for r in held]
-    char_w = F.Text("0" * 100, font=F.L.FONT, font_size=F.L.FONT_SIZE).width / 100
-    return rows, x0, ys, char_w / F.config.frame_width * W
+    char_w = S.char_width(S.FONT, S.FONT_SIZE)
+    return rows, x0, ys, char_w / config.frame_width * W
 
 
 def burn_cells(rows, n):

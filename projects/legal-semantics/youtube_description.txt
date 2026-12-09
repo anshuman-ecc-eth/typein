@@ -1,19 +1,19 @@
 Legal AI can read every case ever written. It still doesn't know what the law means.
 
 0:00 The messy bucket
-0:12 Legal semantics, on the other side
-0:39 Meaningful vs legally meaningful
-1:03 Not logic, but interpretation
-1:19 The official class
-1:49 The judges' dinner
-2:08 Context is sociological
-2:21 No checklist to automate
-2:57 What automation cannot do
-3:21 The same problem in mathematics
-3:48 Consensus, and a never-ending series
-4:14 Would a superintelligent legal AI ask for regulation?
-4:27 The sociological filter
-4:45 Keep calm and carry on
+0:13 Legal semantics, on the other side
+0:40 Meaningful vs legally meaningful
+1:04 Not logic, but interpretation
+1:20 The official class
+1:51 The judges' dinner
+2:11 Context is sociological
+2:23 No checklist to automate
+2:59 What automation cannot do
+3:25 The same problem in mathematics
+3:51 Consensus, and a never-ending series
+4:16 Would a superintelligent legal AI ask for regulation?
+4:30 The sociological filter
+4:49 Keep calm and carry on
 
 A short essay on why "legal semantics" is not another productivity tool for lawyers.
 

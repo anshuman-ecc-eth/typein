@@ -1,49 +1,43 @@
-"""Extended demo: sources, officials, automation and the final two-box filter.
+"""Demo2 -- the cue-board essay: type-in sentences with animated diagrams.
 
-Run:
-    ./.mamba/envs/.menv/bin/manim demo2_scene.py Demo2
+The cues in ``script.txt`` are prose descriptions of a diagram transformation.
+Each one is matched, after normalisation, to a registered implementation in
+this module (or one of the built-in ones in :mod:`typein.diagrams`).  A cue with
+no implementation is a hard error.
+
+Render::
+
+    python -m typein render projects/demo2
 """
+
+from __future__ import annotations
 
 import math
 import os
-import random
+import sys
 
 import numpy as np
 from manim import *
 
-from demo_scene import *  # noqa: F401,F403
-from demo_scene import (
-    Board,
-    CUE_IMPLS,
-    CUE_SLOW,
-    CUE_HOLD,
-    CUE_FADE,
-    COMPACT_W,
-    COMPACT_TITLE_SIZE,
-    COMPACT_ITEM_SIZE,
-    CYAN,
-    GREEN_SPIRAL,
-    PURPLE_SPIRAL,
-    PINK,
-    FONT,
-    FADE_OUT,
-    ITEM_LIFT,
-    Signal,
-    build_web_graph,
-    capture_opacities,
-    cue,
-    fade_factor_captured,
-    fade_in_captured,
-    make_dashes,
-    make_item,
-)
-
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCRIPT2 = os.path.join(HERE, "script_demo2.txt")
+ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+for _p in (ROOT, os.path.join(ROOT, "vendor")):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
 
-# Keep every partial segment so later text edits can reuse the warm cache.
-config.max_files_cached = 4000
+import typein.style  # noqa: F401,E402  (configures the frame, registers the font)
+from typein import style  # noqa: E402
+from typein.board import *  # noqa: F401,F403,E402
+from typein.config import load  # noqa: E402
+from typein.diagrams import *  # noqa: F401,F403,E402  (registers the built-in cues)
+from typein.scene import CueScene  # noqa: E402
+from typein.style import config  # noqa: E402
 
+PROJECT = load(os.path.join(HERE, "project.toml"))
+PROJECT.apply_text_overrides()
+config.max_files_cached = PROJECT.data["render"]["partials"]
+
+SCRIPT = str(PROJECT.script)
 
 def place_board(b, x, top):
     b.group.move_to([x, top - b.group.height / 2, 0])
@@ -828,5 +822,7 @@ def cue_final(scene, state):
     state["remove_list"] = all_mobjects
 
 
-class Demo2(CueDemo):
-    script_path = SCRIPT2
+class Demo2(CueScene):
+    script_path = SCRIPT
+    BPM = PROJECT.data["timing"]["bpm"]
+    MIN_HOLD = PROJECT.data["timing"]["min_hold"]

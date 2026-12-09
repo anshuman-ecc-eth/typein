@@ -22,7 +22,7 @@ from math import ceil
 
 from PIL import ImageDraw, ImageFont
 
-HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 COLS, ROWS = 100, 30
 FPS = 30
@@ -41,7 +41,7 @@ SPRITE_W = 26
 # video size, so the bubble reads like a speech bubble rather than a terminal
 # box.  The box itself is still ASCII.
 BUBBLE_X, BUBBLE_CY = 36, 11
-TEXT_FONT = os.path.join(HERE, "fonts", "PixelifySans.ttf")
+TEXT_FONT = os.path.join(ROOT, "fonts", "PixelifySans.ttf")
 TEXT_SIZE = 84
 TEXT_PAD_X, TEXT_PAD_Y = 44, 36
 TEXT_GAP = 10
@@ -277,7 +277,7 @@ class SalesScene:
 
     def render_frame(self, index: int, raster=None):
         """Full 1920x1080 frame: ASCII grid + Pixelify Sans dialog."""
-        from ascii_stage import Raster
+        from typein.ascii_stage import Raster
 
         plain, col, text = self.compose(index)
         if raster is None:
@@ -326,8 +326,8 @@ if __name__ == "__main__":
 
     from PIL import Image
 
-    sys.path.insert(0, HERE)
-    from ascii_stage import Raster
+    sys.path.insert(0, ROOT)
+    from typein.ascii_stage import Raster
 
     print("total", TOTAL_FRAMES, "frames", round(TOTAL_FRAMES / FPS, 3), "s",
           "|", TOTAL_BEATS, "beats")

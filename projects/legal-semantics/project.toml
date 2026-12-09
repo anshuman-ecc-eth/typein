@@ -1,0 +1,35 @@
+[project]
+title = "Legal semantics cannot be automated"
+slug = "legal-semantics"
+script = "script.txt"
+
+[text]
+font_size = 34
+max_w = 12.4
+max_h = 7.0
+row_buff = 0.32
+cps = 30.0
+fade_out = 0.14
+gap = 0.10
+highlight = "legal semantics"
+
+[timing]
+bpm = 95.0
+min_hold = 0.90
+
+[audio]
+# Kevin MacLeod -- "Investigations", measured at 95.0 BPM, 148 whole beats.
+track = "media/audios/Kevin-MacLeod-Investigations(chosic.com).mp3"
+beats = 148
+fade = 3.0
+
+[render]
+scene = "legal_semantics.py:LegalSemantics"
+scenes = ["LegalSemantics"]
+scene_dir = "media/videos/legal_semantics/1080p30"
+
+[assembly]
+master = "media/videos/legal_semantics/1080p30/LegalSemantics.mp4"
+pieces = [
+  { scene = "LegalSemantics", bpm = 95.0 },
+]

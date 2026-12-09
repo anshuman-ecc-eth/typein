@@ -1,0 +1,29 @@
+[project]
+title = "Cue demo"
+slug = "cue-demo"
+script = "script.txt"
+
+[text]
+highlight = "legal semantics"
+
+[timing]
+bpm = 95.0
+min_hold = 0.90
+
+[audio]
+track = "media/audios/Kevin-MacLeod-Investigations(chosic.com).mp3"
+beats = 148
+fade = 3.0
+
+[render]
+scene = "demo_scene.py:CueDemo"
+scene_dir = "media/videos/demo_scene/1080p30"
+scenes = ["CueDemo"]
+partials = 4000
+cue = true
+
+[assembly]
+master = "media/videos/demo_scene/1080p30/CueDemo.mp4"
+pieces = [
+  { scene = "CueDemo", bpm = 95.0 },
+]

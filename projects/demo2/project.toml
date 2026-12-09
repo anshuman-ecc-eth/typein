@@ -1,0 +1,36 @@
+[project]
+title = "Demo2"
+slug = "demo2"
+script = "script.txt"
+
+[text]
+font_size = 34
+max_w = 12.4
+max_h = 7.0
+row_buff = 0.32
+cps = 30.0
+fade_out = 0.14
+gap = 0.10
+highlight = "legal semantics"
+
+[timing]
+bpm = 95.0
+min_hold = 0.90
+
+[audio]
+track = "media/audios/Kevin-MacLeod-Investigations(chosic.com).mp3"
+beats = 148
+fade = 1.0
+
+[render]
+scene = "demo2_scene.py:Demo2"
+scene_dir = "media/videos/demo2_scene/1080p30"
+scenes = ["Demo2"]
+partials = 4000
+cue = true
+
+[assembly]
+master = "media/videos/demo2_scene/1080p30/Demo2.mp4"
+pieces = [
+  { scene = "Demo2", bpm = 95.0 },
+]
