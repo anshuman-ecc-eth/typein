@@ -29,7 +29,7 @@ scenes = ["LegalSemantics"]
 scene_dir = "media/videos/legal_semantics/1080p30"
 
 [assembly]
-master = "media/videos/legal_semantics/1080p30/LegalSemantics.mp4"
+master = "media/videos/legal_semantics/LegalSemantics.mp4"
 pieces = [
   { scene = "LegalSemantics", bpm = 95.0 },
 ]

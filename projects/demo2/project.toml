@@ -30,7 +30,7 @@ partials = 4000
 cue = true
 
 [assembly]
-master = "media/videos/demo2_scene/1080p30/Demo2.mp4"
+master = "media/videos/demo2/Demo2.mp4"
 pieces = [
   { scene = "Demo2", bpm = 95.0 },
 ]
