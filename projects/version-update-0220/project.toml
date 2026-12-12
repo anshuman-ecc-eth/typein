@@ -1,0 +1,61 @@
+[project]
+title = "Version update (hyvmind.app, 0.22.0)"
+slug = "version-update-0220"
+script = "script.txt"
+
+[text]
+font_size = 34
+max_w = 12.4
+max_h = 7.0
+row_buff = 0.32
+cps = 30.0
+fade_out = 0.14
+gap = 0.10
+# No phrase is highlighted in this video; the sentinel matches nothing.
+highlight = "__none__"
+thought_colour = "#888888"
+
+[timing]
+bpm = 108.0
+min_hold = 0.90
+
+[audio]
+# Loopster, measured at 108.0 BPM, 327 whole beats (181.667s). The measured
+# beat grid is 115.6 ms behind the cut grid, so padms shifts it forward.
+track = "media/audios/Loopster.mp3"
+beats = 327
+fade = 3.0
+# Loopster is mastered quietly: +4 dB brings the bed to about -15 LUFS,
+# with peaks limited to -1.5 dBFS.
+gain = 4.0
+padms = 116
+
+[render]
+# ``scene`` tells the loader which module holds the scene classes; ``scenes``
+# is the actual render list.
+scene = "version_update_scene.py:UpdateA"
+scenes = ["UpdateA", "UpdateB", "UpdateC", "UpdateD", "UpdateE", "UpdateF", "UpdateG", "UpdateH"]
+scene_dir = "media/videos/version_update_scene/1080p30"
+partials = 4000
+
+[assembly]
+master = "media/videos/version_update/VersionUpdate0220.mp4"
+# media/clips30/*.mp4 are the 30 fps, audio-stripped copies made by
+# render_version_update.sh from media/clips/*.mp4.
+pieces = [
+  { scene = "UpdateA", bpm = 108.0 },
+  { file = "media/clips30/1.mp4", bpm = 108.0 },
+  { scene = "UpdateB", bpm = 108.0 },
+  { file = "media/clips30/2.mp4", bpm = 108.0 },
+  { scene = "UpdateC", bpm = 108.0 },
+  { file = "media/clips30/3.mp4", bpm = 108.0 },
+  { scene = "UpdateD", bpm = 108.0 },
+  { file = "media/clips30/4.mp4", bpm = 108.0 },
+  { scene = "UpdateE", bpm = 108.0 },
+  { file = "media/clips30/5.mp4", bpm = 108.0 },
+  { scene = "UpdateF", bpm = 108.0 },
+  { file = "media/clips30/6.mp4", bpm = 108.0 },
+  { scene = "UpdateG", bpm = 108.0 },
+  { file = "media/clips30/7.mp4", bpm = 108.0 },
+  { scene = "UpdateH", bpm = 108.0 },
+]

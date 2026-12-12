@@ -1,0 +1,41 @@
+Hullo hullo & welcome back.
+Here are some updates.
+... for dotapp, v 0.22.0.
+The 'Notes' page is now called 'Editor'.
+{{insert clip 1}}
+The navigation sidebar on the right has also improved.
+You can quickly add subfolders,
+... sources, attributes, interpretation files
+... navigate and rename them
+.... using arrow keys and enter.
+{{insert clip 2}}
+Tiny chips on the right will tell you
+... whether the selected folder
+... is a curation, swarm, location, or law token
+You'll see the option to add interpretation files
+... at the fourth level
+... that's because of Hyvmind's five-node hierarchy
+[... I've linked a video below ICYDKWTM.]
+{{insert clip 3}}
+Another tiny update to the Editor page
+... is a formatting bar below Attributes.
+... ah yes, forgot to say, 'Frontmatter' is now called 'Attributes'
+... it's just metadata for your notes
+... nothing fancy.
+{{insert clip 4}}
+Below the Attributes, you'll see a new formatting bar
+If you're unfamiliar with markdown
+... this should make writing a lot easier.
+{{insert clip 5}}
+There's a small change in the Settings page as well.
+The "Obsidian Plugin" section
+... is now part of "linked accounts".
+{{insert clip 6}}
+Last but not the least
+... you can now push your Hyvmind notes
+... back to obsidian in one click!
+{{insert clip 7}}
+That's all for this version.
+If you face bugs or have feature requests
+I'm at anshuman.11 on signal B)
+Namaskaram. 🙏🏼
