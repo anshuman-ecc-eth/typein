@@ -11,8 +11,8 @@ small vertical offset -- exactly how the reference animates.  The bubble's box
 is part of the character grid; its text is drawn in pixels on top with Pixelify
 Sans at video size, typed in one character at a time.
 
-    python sales_scene.py                 # contact sheet
-    python tools/ascii_clip.py --effect salesman
+    python projects/faith-in-a-box/clips/sales.py           # contact sheet
+    python tools/ascii_clip.py --module projects/faith-in-a-box/clips/sales.py
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from math import ceil
 
 from PIL import ImageDraw, ImageFont
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 COLS, ROWS = 100, 30
 FPS = 30

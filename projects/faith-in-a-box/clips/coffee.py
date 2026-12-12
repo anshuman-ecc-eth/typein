@@ -6,8 +6,8 @@ the character changes as it rises (`~` near the cup, `(` `)` , then `'`).
 The wisp cycle is 49 frames and the clip is one cycle (5 pulses at 182 BPM),
 so the steam loops exactly.
 
-    python coffee_scene.py
-    python tools/ascii_clip.py --effect coffee
+    python projects/faith-in-a-box/clips/coffee.py
+    python tools/ascii_clip.py --module projects/faith-in-a-box/clips/coffee.py
 """
 
 from __future__ import annotations

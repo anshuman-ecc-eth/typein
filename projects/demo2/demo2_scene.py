@@ -2,8 +2,8 @@
 
 The cues in ``script.txt`` are prose descriptions of a diagram transformation.
 Each one is matched, after normalisation, to a registered implementation in
-this module (or one of the built-in ones in :mod:`typein.diagrams`).  A cue with
-no implementation is a hard error.
+this module or in the shared :mod:`diagrams` example module.  A cue with no
+implementation is a hard error.
 
 Render::
 
@@ -21,7 +21,8 @@ from manim import *
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
-for _p in (ROOT, os.path.join(ROOT, "vendor")):
+for _p in (ROOT, os.path.join(ROOT, "vendor"),
+           os.path.join(ROOT, "projects", "common")):
     if _p not in sys.path:
         sys.path.insert(0, _p)
 
@@ -29,7 +30,7 @@ import typein.style  # noqa: F401,E402  (configures the frame, registers the fon
 from typein import style  # noqa: E402
 from typein.board import *  # noqa: F401,F403,E402
 from typein.config import load  # noqa: E402
-from typein.diagrams import *  # noqa: F401,F403,E402  (registers the built-in cues)
+from diagrams import *  # noqa: F401,F403,E402  (registers the shared example cues)
 from typein.scene import CueScene  # noqa: E402
 from typein.style import config  # noqa: E402
 
@@ -98,7 +99,6 @@ def cue_sources(scene, state):
     left = state["board"]
     right = state["right"]
     random_box = state["random"]
-    from demo_scene import fade_in_boards
 
     fade_in_boards(scene, [left, right, random_box], 0.28 * CUE_SLOW)
 
@@ -824,5 +824,6 @@ def cue_final(scene, state):
 
 class Demo2(CueScene):
     script_path = SCRIPT
+    PHRASE = PROJECT.data["text"]["highlight"]
     BPM = PROJECT.data["timing"]["bpm"]
     MIN_HOLD = PROJECT.data["timing"]["min_hold"]

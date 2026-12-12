@@ -1,9 +1,9 @@
-"""The built-in diagram cues.
+"""Example diagram cues for the cue-board projects.
 
-These implement the vocabulary used by the Demo2 essay: outlined cards that
-open, split and stack, filters made of pulsing dots, spiral and web
-transformations, and the final two-box filter.  Projects can reuse them as-is
-or register their own with :func:`typein.board.cue`.
+These implement a vocabulary of outlined cards that open, split and stack,
+filters made of pulsing dots, spiral and web transformations, and a final
+two-box filter.  A project can reuse them as-is or register its own with
+:func:`typein.board.cue`.
 
 A cue is matched to its script line by normalised prose, so the wording in the
 script and the wording in the decorator must agree.
@@ -17,7 +17,9 @@ import random
 import numpy as np
 from manim import *
 
-from .board import *  # noqa: F401,F403
+from typein.board import *  # noqa: F401,F403
+
+LEGAL_SEM_TOP = 1.6
 
 @cue(
     'Create a central 2d box with the title Legal Productivity Tools. '

@@ -4,15 +4,20 @@ Same character, same stage as ``sales_scene`` -- different script.  Each entry
 in BUBBLES is one speech bubble, already broken into lines; BEATS is how long
 that bubble holds (typing runs at the shared 42 cps).
 
-    python sales_rag_scene.py
-    python tools/ascii_clip.py --effect rag
+    python projects/faith-in-a-box/clips/sales_rag.py
+    python tools/ascii_clip.py --module projects/faith-in-a-box/clips/sales_rag.py
 """
 
 from __future__ import annotations
 
 import os
+import sys
 
-from typein.clips.sales import BEAT, BPM, COLS, FPS, ROWS, SalesScene
+HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+
+from sales import BEAT, BPM, COLS, FPS, ROWS, SalesScene
 
 BUBBLES = [
     ["If legal semantics is", "all about identifying", "relevant Sources..."],
@@ -42,7 +47,7 @@ if __name__ == "__main__":
 
     from PIL import Image
 
-    ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     sys.path.insert(0, ROOT)
     from typein.ascii_stage import Raster
 

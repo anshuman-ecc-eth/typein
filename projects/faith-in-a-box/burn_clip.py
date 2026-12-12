@@ -5,9 +5,9 @@ is derived from the same engine that renders the screens (same font size, same
 left edge, same row centres) and each character is drawn per cell in Press
 Start 2P -- flame characters (Unicode blocks) fall back to DejaVu Sans Mono.
 
-Currently unused by the shipped projects; kept as an option.
+Project-local and currently unused; kept as an option.
 
-    python tools/burn_clip.py [out.mp4]
+    python projects/faith-in-a-box/burn_clip.py [out.mp4]
 """
 from __future__ import annotations
 
@@ -17,9 +17,10 @@ import re
 import subprocess
 import sys
 
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, HERE)
-sys.path.insert(0, os.path.join(HERE, "vendor"))
+PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(PROJECT_DIR))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "vendor"))
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -34,15 +35,15 @@ SOURCE_FRAMES = 100          # the ignite phase; the effect reforms the text aft
 SGR = re.compile(r"\x1b\[38;2;(\d+);(\d+);(\d+)m(.)\x1b\[0m")
 ASCII_ONLY = re.compile(r"[\x20-\x7e]")
 
-PS2P = ImageFont.truetype(os.path.join(HERE, "fonts", "PressStart2P-Regular.ttf"), 64)
-MONO = ImageFont.truetype(os.path.join(HERE, "fonts", "DejaVuSansMono-Regular.ttf"), 64)
+PS2P = ImageFont.truetype(os.path.join(ROOT, "fonts", "PressStart2P-Regular.ttf"), 64)
+MONO = ImageFont.truetype(os.path.join(ROOT, "fonts", "DejaVuSansMono-Regular.ttf"), 64)
 
 
 def faith_last_line() -> tuple[str, str]:
     """The last screen of the faith project's fourth block (the burn shot)."""
     import importlib.util
 
-    path = os.path.join(HERE, "projects", "faith-in-a-box", "faith_scene.py")
+    path = os.path.join(PROJECT_DIR, "faith_scene.py")
     spec = importlib.util.spec_from_file_location("faith_project", path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)

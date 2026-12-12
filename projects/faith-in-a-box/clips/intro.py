@@ -6,8 +6,8 @@ form spinning rings, and settle back into "All Aboard / the Anti-Hype Train".
 Press Start 2P advances exactly one em per character, so the grid is square and
 each glyph fills its cell.
 
-    python intro_scene.py           # contact sheet
-    python tools/ascii_clip.py --effect intro
+    python projects/faith-in-a-box/clips/intro.py           # contact sheet
+    python tools/ascii_clip.py --module projects/faith-in-a-box/clips/intro.py
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from random import choice, random as rand
 
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 VENDOR = os.path.join(ROOT, "vendor")
 if VENDOR not in sys.path:
     sys.path.insert(0, VENDOR)

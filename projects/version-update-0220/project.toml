@@ -11,8 +11,8 @@ row_buff = 0.32
 cps = 30.0
 fade_out = 0.14
 gap = 0.10
-# No phrase is highlighted in this video; the sentinel matches nothing.
-highlight = "__none__"
+# No phrase is highlighted in this video.
+highlight = ""
 thought_colour = "#888888"
 
 [timing]
